@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file,CMakeFiles/Heap.dir/link.d CMakeFiles/Heap.dir/main.cpp.o -o Heap
